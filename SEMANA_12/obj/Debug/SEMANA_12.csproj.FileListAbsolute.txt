@@ -1,0 +1,7 @@
+C:\Users\atoch\OneDrive\Escritorio\SEMANA_12\SEMANA_12\bin\Debug\SEMANA_12.exe.config
+C:\Users\atoch\OneDrive\Escritorio\SEMANA_12\SEMANA_12\bin\Debug\SEMANA_12.exe
+C:\Users\atoch\OneDrive\Escritorio\SEMANA_12\SEMANA_12\bin\Debug\SEMANA_12.pdb
+C:\Users\atoch\OneDrive\Escritorio\SEMANA_12\SEMANA_12\obj\Debug\SEMANA_12.csproj.AssemblyReference.cache
+C:\Users\atoch\OneDrive\Escritorio\SEMANA_12\SEMANA_12\obj\Debug\SEMANA_12.csproj.CoreCompileInputs.cache
+C:\Users\atoch\OneDrive\Escritorio\SEMANA_12\SEMANA_12\obj\Debug\SEMANA_12.exe
+C:\Users\atoch\OneDrive\Escritorio\SEMANA_12\SEMANA_12\obj\Debug\SEMANA_12.pdb
